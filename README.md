@@ -1,5 +1,9 @@
 # Canada Vigilance – Adverse Reaction Analytics
 
+[Try the counting demo](https://wilfried-attessi.github.io/#vigilance) · [Python example](counts.py) · [Tests](test_counts.py)
+
+**One report, two products, three reactions.** A join across both child tables creates six rows. Running `python counts.py` counts one report, two product entries and three reaction entries separately. Run `python -m unittest -v` for duplicate products, empty filters and invalid IDs. This standalone demonstration uses invented identifiers and Python's standard library. The team application and its separate test suite remain private.
+
 Interactive Streamlit dashboard for exploring Health Canada's adverse drug reaction reports: how many reports come in, how serious they are, which drugs and which reactions are involved – with every number traceable to a clear denominator.
 
 Built by a five-person team in two one-week Agile sprints. The source code is kept in the team's private repository; this page summarises the project and my part in it.
